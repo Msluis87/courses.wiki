@@ -17,8 +17,11 @@ Het Default project word dan lijdend!.
 --project 2  
 ----Onderdelen 2  
 
-Kopieer de map Design Data en Templates naar een persoonlijke folder. Hierin kun je, je instellingen aanpassen en blijft het origineel onaangepast.  
- 
+Kopieer de map Design Data en Templates naar een persoonlijke folder. Hierin kun je, je instellingen aanpassen en blijft het origineel onaangepast. Je moet uiteraard in jouw default projecten map hierin wel naar verwijzen! Deze verwijzing is te vinden bij het opzetten van een project, bij Folder options.     
+
+###Instellen default drawing dimensions:  
+Bij Tools > Aplication Options >file > Configure default template> MM/ISO   
+
 ###Extra Features:  
 3D PDF  Mogelijk in Inventor 2017
 
