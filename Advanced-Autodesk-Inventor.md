@@ -38,6 +38,19 @@ Kiezen uit optiemenu om toe te aam 3d model opties.
   
 Hiernaar werkt het heel snel. Aanklikken bij primitives > assenvlak aanklikken > de gevraagde gegevens invoeren > klaar!  
 
+#Part  
+Een aantal mogelijkheden in een part  
+###View  
+Normaal staat in view alleen de master. Als je hierbij een aantal views toevoegt, rechtermuisknop > new, dan kun je een aantal views als standaard toevoegen, je kunt ook verschillende appearances toevoegen.  
+
+#Samenstelling
+Een aantal mogelijkheden in een samenstelling  
+### Level of Detail  
+Je kunt in een samenstelling meerdere level of  details toevoegen. Door het surpressen van onderdelen worden deze NIET in het geheugen van je computer geladen. Hierdoor kun je soms sneller door een samenstelling heen lopen.   
+
+
+#Overig  
+
 ###Extra Features:  
 3D PDF  Mogelijk in Inventor 2017
 
