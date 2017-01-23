@@ -56,9 +56,16 @@ Soms wil je een onderdeel binnen 2 posities bewegen. Dit kun je doen door middel
 # Tekening  
 Een aantal mogelijkheden in een tekening.  
   
-### Dimensies arrangen  
+### Dimensies arrangeren  
 Als je een aantal maten ingevoerd heb is een snelle methode om deze in via de "auto arrange" functie uit te lijnen.  
 Let hierbij wel op dat je dit per as doet!  
+  
+###Sketch Blocks  
+Je kunt in sketch mode ook sketch blocks creëren. Deze optie staat in het pull down menu van Create.
+
+###Multibody Parts  
+In een part is het mogelijk om een extrusie als een nieuwe solid te cextruderen. Dit heet dan een multibody part.  
+Via Manage> Layout> Make Part of Make Components kunnen de solids individueel geexporteerd worden. De gehele multibody word dan een assembly!
 
 #Overig  
   
