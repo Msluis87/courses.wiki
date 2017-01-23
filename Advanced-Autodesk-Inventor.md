@@ -31,7 +31,13 @@ Bij het creëren van een werktekening un je aan de hand van: "retrieve dimension
 
 ### Hole and Thread gegevens ophalen.  
 Bij het plaatsen van schroefdraad in een gat door middel van "hole and thread" word gebruik gemaakt van de lookup tabel waarnaar verwezen word in jouw project folder \Design Data\XLS\en-US\thread.xls. In dit excel bestand kun je jouw voorkeur geven aan wat bijvoorbeeld bovenaan in je optielijst komt te staan en hoe de maat op de tekening weergegeven word (groene lijst)   
- 
+  
+###Primitives  
+Snel plaatsen van een; Box, Cilinde, Sphere en Torus.  
+Kiezen uit optiemenu om toe te aam 3d model opties.  
+  
+Hiernaar werkt het heel snel. Aanklikken bij primitives > assenvlak aanklikken > de gevraagde gegevens invoeren > klaar!  
+
 ###Extra Features:  
 3D PDF  Mogelijk in Inventor 2017
 
