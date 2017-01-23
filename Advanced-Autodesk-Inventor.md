@@ -1,7 +1,7 @@
 Datum cursus: 19-20 Januari 2017   
-Cursus gegeven door: Antal Hassebar
+Cursus gegeven door: Antal Hassebar van ICN Solutions
 
-![](http://cdn.orgsta-bignendzi.savviihq.com/wp-content/uploads/2016/06/Jubileum-ICN.jpg)  
+![](https://www.brandeps.com/logo-download/T/TUe-Technische-Universiteit-Eindhoven-01.png)  
 
 Usefull websites:  
 [Inventorusers.eu](Inventorusers.eu)
