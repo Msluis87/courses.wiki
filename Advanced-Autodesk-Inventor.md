@@ -22,6 +22,16 @@ Kopieer de map Design Data en Templates naar een persoonlijke folder. Hierin kun
 ###Instellen default drawing dimensions:  
 Bij Tools > Aplication Options >file > Configure default template> MM/ISO   
 
+### Toleranties invoegen in Part  
+Bij het dimensioneren van een onderdeel is het mogelijke om aan de hand van het submenu hier een tolerantie aan te hangen.  
+Hierdoor kan er in bijvoorbeeld een samenstelling naast de getekende maat, ook de uiterste maten gevisualiseerd worden.  
+Bij het creëren van een werktekening un je aan de hand van: "retrieve dimensions" de tolerenties ook opgehaald worden. 
+   
+!! Let hierbij op  jouw assenstelsel soms worden de maten niet weergegeven, dit kan komen doordat jouw getekend assenvlak er haaks op staan. !! 
+
+### Hole and Thread gegevens ophalen.  
+Bij het plaatsen van schroefdraad in een gat door middel van "hole and thread" word gebruik gemaakt van de lookup tabel waarnaar verwezen word in jouw project folder \Design Data\XLS\en-US\thread.xls. In dit excel bestand kun je jouw voorkeur geven aan wat bijvoorbeeld bovenaan in je optielijst komt te staan en hoe de maat op de tekening weergegeven word (groene lijst)   
+ 
 ###Extra Features:  
 3D PDF  Mogelijk in Inventor 2017
 
