@@ -50,11 +50,33 @@ Een aantal mogelijkheden in een samenstelling
 ### Level of Detail  
 Je kunt in een samenstelling meerdere level of  details toevoegen. Door het surpressen van onderdelen worden deze NIET in het geheugen van je computer geladen. Hierdoor kun je soms sneller door een samenstelling heen lopen.   
 
+### Constraints Limits  
+Soms wil je een onderdeel binnen 2 posities bewegen. Dit kun je doen door middel van Constraint limits. Als je dit combineert met verschillende views kun je dit ook combineren op een tekening. meerder posities.
+  
+# Tekening  
+Een aantal mogelijkheden in een tekening.  
+  
+### Dimensies arrangen  
+Als je een aantal maten ingevoerd heb is een snelle methode om deze in via de "auto arrange" functie uit te lijnen.  
+Let hierbij wel op dat je dit per as doet!  
 
 #Overig  
+  
+###Parameters Linken  
+In Inventor is het op twee manieren mogelijk om een parameter binnen verschillende onderdelen te linken.
+1. Binnen een multibody part/ nieuw part in samenstelling
+2. Via Parameters> Link > *.ipt Let hierbij op dat in het begin alleen de genoemde parameters weergegeven worden.  
+  
+Methode twee is de netste oplossing, mocht bij een multiebody het origineel verwijderd worden dan word deze floatend. Deze is dan niet meer bemaat!!  
 
 ###Extra Features:  
-3D PDF  Mogelijk in Inventor 2017
+3D PDF  Mogelijk in Inventor 2017  
+
+### BOM in Style library  
+Qty -- totale lengte of hoeveelheid
+Base Qty -- Lengte per stuk  
+Unit Qty -- Lengte per stuk  
+Item Qty -- Hoeveelheid (aantal)  
 
 ###Extra genoemde Software:  
 Nastran + CFD  
