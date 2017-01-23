@@ -22,6 +22,10 @@ Kopieer de map Design Data en Templates naar een persoonlijke folder. Hierin kun
 ###Instellen default drawing dimensions:  
 Bij Tools > Aplication Options >file > Configure default template> MM/ISO   
 
+
+#Part  
+Een aantal mogelijkheden in een part  
+  
 ### Toleranties invoegen in Part  
 Bij het dimensioneren van een onderdeel is het mogelijke om aan de hand van het submenu hier een tolerantie aan te hangen.  
 Hierdoor kan er in bijvoorbeeld een samenstelling naast de getekende maat, ook de uiterste maten gevisualiseerd worden.  
@@ -38,8 +42,6 @@ Kiezen uit optiemenu om toe te aam 3d model opties.
   
 Hiernaar werkt het heel snel. Aanklikken bij primitives > assenvlak aanklikken > de gevraagde gegevens invoeren > klaar!  
 
-#Part  
-Een aantal mogelijkheden in een part  
 ###View  
 Normaal staat in view alleen de master. Als je hierbij een aantal views toevoegt, rechtermuisknop > new, dan kun je een aantal views als standaard toevoegen, je kunt ook verschillende appearances toevoegen.  
 
