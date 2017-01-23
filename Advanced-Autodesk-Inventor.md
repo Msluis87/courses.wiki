@@ -62,9 +62,9 @@ Let hierbij wel op dat je dit per as doet!
 
 #Overig  
   
-###Parameters Linken  
-In Inventor is het op twee manieren mogelijk om een parameter binnen verschillende onderdelen te linken.
-1. Binnen een multibody part/ nieuw part in samenstelling
+###Parameters Linken   
+In Inventor is het op twee manieren mogelijk om een parameter binnen verschillende onderdelen te linken.  
+1. Binnen een multibody part/ nieuw part in samenstelling  
 2. Via Parameters> Link > *.ipt Let hierbij op dat in het begin alleen de genoemde parameters weergegeven worden.  
   
 Methode twee is de netste oplossing, mocht bij een multiebody het origineel verwijderd worden dan word deze floatend. Deze is dan niet meer bemaat!!  
